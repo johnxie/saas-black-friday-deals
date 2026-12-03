@@ -87,6 +87,7 @@ CRM, virtual staging, and listing tools.
 | Product | Deal | Code | Ends |
 | --- | --- | --- | --- |
 | [Contentpen](https://contentpen.ai/black-friday) | 40% off the first year of annual plans, or 20% off the first 3 months of quarterly plans. The first 10 Scale or Agency buyers get an extra workspace free for 12 months. | No code needed | Nov 30, 2026 (11:59 PM ET) |
+| [Taskade](https://www.taskade.com/pricing) | 30% off the first invoice on yearly plans for new subscribers. Max monthly qualifies. Monthly Starter, Pro, and Business excluded. Enterprise and one-time license excluded. Type CYBER on the payment page at checkout. | CYBER | Dec 31, 2026 |
 | [Wordform AI](https://wordform.ai/special/bfcm/) | Cyber Monday pricing on Wordform AI, revealed on a live webinar on Nov 30, with a 30-day money-back guarantee | No code needed | Dec 1, 2026 (11 AM ET) |
 
 ## Website and design
